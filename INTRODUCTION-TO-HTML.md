@@ -18,3 +18,66 @@ Let's quickly review each part of the element pictured:
 * Opening Tag — the first HTML tag used to start an HTML element. The tag type is surrounded by opening and closing angle brackets.
 * Content — The information (text or other elements) contained between the opening and closing tags of an HTML element.
 * Closing tag — the second HTML tag used to end an HTML element. Closing tags have a forward slash (/) inside of them, directly after the left angle bracket.
+![HTML Anatomy](https://user-images.githubusercontent.com/38347258/54081251-1dde9e80-4334-11e9-93cb-39fa0b8c5b45.png)
+### The Body
+One of the key HTML elements we use to build a webpage is the body element. Only content inside the opening and closing body tags can be displayed to the screen. Here's what opening and closing body tags look like:
+`<body> </body>`
+Once the file has a body, many different types of content – including text, images, and buttons – can be added to the body.
+```html
+    <body> 
+        <p>What's up, doc?</p> 
+    </body>
+```
+### HTML Structure
+HTML is organized as a collection of family tree relationships. As you saw in the last exercise, we placed `<p>` tags within `<body>` tags. When an element is contained inside another element, it is considered the child of that element. The child element is said to be nested inside of the parent element.
+```html
+    <body> 
+        <p>This paragraph is a child of the body</p> 
+    </body>
+```
+In the example above, the `<p>` element is nested inside the `<body>` element. The `<p>`element is considered a child of the `<body>` element, and the `<body>` element is considered the parent. You can also see that we've added two spaces of indentation (using the `spacebar`) for better readability.
+
+Since there can be multiple levels of nesting, this analogy can be extended to grandchildren, great-grandchildren, and beyond. The relationship between elements and their ancestor and descendent elements is known as *hierarchy*.
+
+Let's consider a more complicated example that uses some new tags:
+```html
+    <body> 
+        <div> 
+            <h1>Sibling to p, but also grandchild of body</h1> 
+            <p>Sibling to h1, but also grandchild of body</p> 
+	</div> 
+    </body>
+```
+In this example, the `<body>` element is the parent of the `<div>` element. Both the `<h1>`and `<p>` elements are children of the `<div>`element. Because the `<h1>` and `<p>` elements are at the same level, they are considered siblings and are both grandchildren of the `<body>` element.
+
+Understanding HTML hierarchy is important because child elements can inherit behavior and styling from their parent element. You'll learn more about webpage hierarchy in when you start digging into CSS.
+
+### Headings
+Headings in HTML are similar to headings in other types of media. For example, in newspapers, large headings are typically used to capture a reader's attention. Other times, headings are used to describe content, like the title of a movie or an educational article.
+
+HTML follows a similar pattern. In HTML, there are six different headings, or heading elements. Headings can be used for a variety of purposes, like titling sections, articles, or other forms of content.
+
+The following is the list of heading elements available in HTML. They are ordered from largest to smallest in size.
+
+1. `<h1>` — used for main headings. All other smaller headings are used for subheadings.
+2. `<h2>`
+3. `<h3>`
+4. `<h4>`
+5. `<h5>`
+6. `<h6>`
+
+The following example code uses a headline intended to capture a reader's attention. It uses the largest heading available, the main heading element:
+```html
+    <h1>BREAKING NEWS</h1>
+```
+### Divs
+One of the most popular elements in HTML is the <div> element. <div> is short for "division" or a container that divides the page into sections. These sections are very useful for grouping elements in your HTML together.
+
+<body> 
+	<div> 
+		<h1>Why use divs?</h1> 
+		<p>Great for grouping elements!</p> 
+	</div> 
+</body>
+<div>s can contain any text or other HTML elements, such as links, images, or videos. Remember to always add two spaces of indentation when you nest elements inside of <div>s for better readability.
+
