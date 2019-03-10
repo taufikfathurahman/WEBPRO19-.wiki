@@ -71,13 +71,28 @@ The following example code uses a headline intended to capture a reader's attent
     <h1>BREAKING NEWS</h1>
 ```
 ### Divs
-One of the most popular elements in HTML is the <div> element. <div> is short for "division" or a container that divides the page into sections. These sections are very useful for grouping elements in your HTML together.
-
-<body> 
-	<div> 
-		<h1>Why use divs?</h1> 
-		<p>Great for grouping elements!</p> 
+One of the most popular elements in HTML is the `<div>` element. `<div>` is short for "division" or a container that divides the page into sections. These sections are very useful for grouping elements in your HTML together.
+```html
+    <body> 
+        <div> 
+            <h1>Why use divs?</h1> 
+            <p>Great for grouping elements!</p> 
 	</div> 
-</body>
-<div>s can contain any text or other HTML elements, such as links, images, or videos. Remember to always add two spaces of indentation when you nest elements inside of <div>s for better readability.
+    </body>
+```
+`<div>`s can contain any text or other HTML elements, such as links, images, or videos. Remember to always add two spaces of indentation when you nest elements inside of `<div>`s for better readability.
+
+### Attributes
+If we want to expand an element's tag, we can do so using an attribute. Attributes are content added to the opening tag of an element and can be used in several different ways, from providing information to changing styling. Attributes are made up of the following two parts:
+* The name of the attribute
+* The value of the attribute
+One commonly used attribute is the `id`. We can use the `id` attribute to specify different content (such as `<div>`s) and is really helpful when you use an element more than once. `id`s have several different purposes in HTML, but for now, we'll focus on how they can help us identify content on our page.
+
+When we add an `id` to a `<div>`, we place it in the opening tag:
+```html
+    <div id="intro"> 
+        <h1>Introduction</h1> 
+    </div>
+```
+
 
